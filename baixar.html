@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#063d2a" />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="apple-touch-icon" href="./logo.png" />
+  <title>Baixar Minha Cidade Muriaé</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #063d2a 0%, #0a5c40 42%, #f4f6f4 42.1%, #f4f6f4 100%);
+      min-height: 100vh;
+      color: #0f172a;
+      display: flex;
+      justify-content: center;
+      padding: 24px 16px 40px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 28px 22px;
+      box-shadow: 0 20px 50px rgba(6, 61, 42, 0.18);
+      text-align: center;
+      height: fit-content;
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #063d2a;
+      line-height: 1.15;
+    }
+    .sub {
+      margin-top: 6px;
+      font-size: 15px;
+      color: #475569;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      background: #ecfdf5;
+      color: #065f46;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .actions {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 18px;
+      padding: 16px 18px;
+      font-weight: 800;
+      font-size: 17px;
+      transition: transform 0.12s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn small {
+      margin-top: 3px;
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+    .btn-android {
+      background: #0a5c40;
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(10, 92, 64, 0.25);
+    }
+    .btn-web {
+      background: #f6d365;
+      color: #052e20;
+      box-shadow: 0 6px 14px rgba(246, 211, 101, 0.35);
+    }
+    .tip {
+      margin-top: 18px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px;
+      text-align: left;
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: #334155;
+    }
+    .tip strong { color: #063d2a; }
+    .tip p + p { margin-top: 8px; }
+    .qr-box {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px dashed #cbd5e1;
+    }
+    .qr-box img {
+      width: 176px;
+      height: 176px;
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+    }
+    .qr-box p {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #64748b;
+    }
+    .qr-links {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .qr-links a { color: #0a5c40; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="./logo.png" alt="Minha Cidade Muriaé" class="logo" />
+    <h1>Minha Cidade Muriaé</h1>
+    <p class="sub">Comércios, ofertas, serviços e mural de Muriaé-MG na palma da mão.</p>
+    <span class="badge">100% grátis para moradores</span>
+
+    <div class="actions" id="actions">
+      <a href="./minha-cidade.apk" download="MinhaCidade-Muriae.apk" class="btn btn-android" id="btn-android">
+        Baixar Aplicativo Android (.apk)
+        <small>Instalação direta e gratuita (6,7 MB)</small>
+      </a>
+      <a href="./" class="btn btn-web" id="btn-web">
+        Abrir no iPhone ou Navegador
+        <small>Funciona na hora sem baixar arquivo</small>
+      </a>
+    </div>
+
+    <div class="tip">
+      <p><strong>No Android:</strong> após baixar, abra o arquivo <em>MinhaCidade-Muriae.apk</em>. Se aparecer aviso de segurança, toque em <em>Permitir</em> e depois em <em>Instalar</em>.</p>
+      <p><strong>No iPhone:</strong> toque no botão amarelo acima pelo Safari, depois toque em <em>Compartilhar</em> e em <em>Adicionar à Tela de Início</em>.</p>
+    </div>
+
+    <div class="qr-box">
+      <img src="./qrcode.png" alt="QR Code Minha Cidade Muriaé" />
+      <p>Compartilhe ou imprima o QR Code do aplicativo:</p>
+      <div class="qr-links">
+        <a href="./qrcode-card.png" download="Cartaz-QRCode-MinhaCidade.png">Baixar cartaz pronto</a>
+        <a href="./qrcode.png" download="QRCode-MinhaCidade.png">Baixar QR limpo</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+      var box = document.getElementById('actions');
+      var web = document.getElementById('btn-web');
+      box.insertBefore(web, box.firstChild);
+    }
+  </script>
+</body>
+</html>
