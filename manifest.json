@@ -1,0 +1,19 @@
+{
+  "name": "Minha Cidade Muriaé",
+  "short_name": "Minha Cidade",
+  "description": "Guia comercial, ofertas, serviços e mural comunitário de Muriaé-MG.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#063d2a",
+  "theme_color": "#063d2a",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
